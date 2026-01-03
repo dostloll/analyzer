@@ -1,0 +1,25 @@
+{
+  "input_source": "text",
+  "character_count": 256,
+  "analysis": {
+    "sentiment": {
+      "sentiment": "positive",
+      "confidence": 0.72,
+      "polarity": 0.45,
+      "subjectivity": 0.38,
+      "vader_scores": {
+        "positive": 0.25,
+        "negative": 0.02,
+        "neutral": 0.73,
+        "compound": 0.72
+      }
+    },
+    "keywords": {
+      "keywords": ["python", "react", "development", "backend", "experience"],
+      "tech_skills": ["python", "react", "api", "docker", "aws"],
+      "soft_skills": ["leadership", "teamwork", "communication"],
+      "word_count": 48,
+      "unique_words": 35
+    }
+  }
+}
